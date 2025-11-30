@@ -1,0 +1,117 @@
+/* FONTS */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: #1e293b;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+nav a {
+    margin-left: 18px;
+    text-decoration: none;
+    color: #cbd5e1;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.hero h2 {
+    font-size: 38px;
+    color: #38bdf8;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #cbd5e1;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0f172a;
+    padding: 12px 22px;
+    margin-top: 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background: #7dd3fc;
+}
+
+/* SERVICES */
+.services {
+    padding: 40px;
+}
+
+.services h2 {
+    text-align: center;
+    color: #38bdf8;
+}
+
+.service-card {
+    background: #1e293b;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+/* CONTACT */
+.contact {
+    padding: 40px;
+}
+
+.contact h2 {
+    text-align: center;
+    color: #38bdf8;
+}
+
+.contact-details p, .contact-details li {
+    color: #cbd5e1;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 18px;
+    background: #1e293b;
+    margin-top: 40px;
+}
+
+/* MOBILE FRIENDLY */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+}
